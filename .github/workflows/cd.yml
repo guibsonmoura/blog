@@ -20,7 +20,7 @@ jobs:
       version: ${{ steps.ver.outputs.version }}
     steps:
       - name: Checkout code
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
 
       - name: Compute version (CalVer)
         id: ver
@@ -62,7 +62,7 @@ jobs:
       IMAGE_TAG: ${{ needs.release.outputs.version }}
     steps:
       - name: Checkout (need the stack file)
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
 
       - name: Sync compose.yml to the server
         uses: appleboy/scp-action@v1
