@@ -28,7 +28,7 @@ gem "omniauth", "~> 2.1"
 gem "omniauth-rails_csrf_protection", "~> 2.0"   # forces CSRF-protected POST to /auth/:provider
 gem "omniauth-google-oauth2", "~> 1.1"
 gem "omniauth-entra-id", "~> 3.0"                # Microsoft Entra / Azure AD
-gem "omniauth-facebook", "~> 10.0"
+gem "omniauth-facebook", "~> 11.0"
 gem "omniauth-twitter2"                          # "Sign in with X" (OAuth 2.0 + PKCE)
 
 # Markdown rendering for post bodies.
